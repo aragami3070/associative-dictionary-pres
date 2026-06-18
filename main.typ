@@ -119,7 +119,7 @@
   #grid(columns: (1fr), [Пример частотного график], [$space$], image("imgs/analytics_chastotni.png", width: 69%))
 ]
 
-== Графиком по возрасту респондентов.
+== График по возрасту респондентов.
 #align(center + horizon)[
   #grid(columns: (1fr), [Пример графика по возрасту респондентов], [$space$], image("imgs/analytics_age.png", width: 69%))
 ]
